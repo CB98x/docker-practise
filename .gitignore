@@ -1,0 +1,10 @@
+# Environment files — never commit real credentials
+.env
+*.env
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
